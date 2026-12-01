@@ -21,7 +21,6 @@ The platform enables users to explore courses, complete quizzes, track their lea
 -  Progress Tracking
 -  Gamified Learning Experience
 -  Fully Responsive Design
--  Fast and Modern React Interface
 ---
 
 ##  Tech Stack
@@ -110,16 +109,6 @@ Open your browser and visit:
 ```text
 http://localhost:5173
 ```
-
----
-
-##  Future Improvements
-
--  AI-Powered Learning Assistant
--  Personalized Learning Recommendations
--  Advanced Gamification & Leaderboards
--  AI-Based Performance Analytics
-- Smart Course Completion Certificates
 
 ---
 
